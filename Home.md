@@ -1,1 +1,7 @@
-Welcome to the sidedish-03 wiki!
+## [그라운드 룰](./Ground-Rule)
+
+## [요구사항 분석)(https://docs.google.com/spreadsheets/d/1PrgBXfpsMmA2X9-J6jcNXZWHr3bXcVmPsJzoE26KTs8/edit#gid=2069856622)
+
+## [Mock API](https://docs.google.com/spreadsheets/d/1Z1EHT3meGchLY4FB0DBFqXmol_P4nteoNdMgEyt8IUo/edit#gid=0)
+
+## [Mock API Data 형태](https://docs.google.com/spreadsheets/d/17oBM74XKAAJdk0NhxQp54gz19tC-P-DY_K3KOiR5GjE/edit#gid=0)
