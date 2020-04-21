@@ -2,6 +2,10 @@
 
 ## [요구사항 분석](https://docs.google.com/spreadsheets/d/1PrgBXfpsMmA2X9-J6jcNXZWHr3bXcVmPsJzoE26KTs8/edit#gid=2069856622)
 
+### DB Schema
+
+![schema](https://i.imgur.com/bBdx7cP.png)
+
 ## [Mock API](https://docs.google.com/spreadsheets/d/1Z1EHT3meGchLY4FB0DBFqXmol_P4nteoNdMgEyt8IUo/edit#gid=0)
 
 ## [Mock API Data 형태](https://docs.google.com/spreadsheets/d/17oBM74XKAAJdk0NhxQp54gz19tC-P-DY_K3KOiR5GjE/edit#gid=0)
