@@ -4,7 +4,7 @@
 
 ### DB Schema
 
-![schema](https://i.imgur.com/bBdx7cP.png)
+![schema](https://i.imgur.com/AhDZrPm.png)
 
 ## [Mock API](https://docs.google.com/spreadsheets/d/1Z1EHT3meGchLY4FB0DBFqXmol_P4nteoNdMgEyt8IUo/edit#gid=0)
 
