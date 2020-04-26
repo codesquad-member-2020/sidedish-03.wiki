@@ -8,6 +8,10 @@
 
 * 전체 목록 출력:  `/best`
 
+  <details>
+  <summary>API 반환 값 보기</summary>
+  <div markdown="1">
+
   ```json
   [
     {
@@ -562,8 +566,15 @@
     }
   ]
   ```
+  
+  </div>
+  </details>
 
 * 개별: `/best/{categoryId}`
+
+  <details>
+  <summary>API 반환 값 보기</summary>
+  <div markdown="1">
 
   ```json
   {
@@ -751,11 +762,18 @@
     ]
   }
   ```
+  
+  </div>
+  </details>
 
 #### 밥찬들(1: 든든한 반찬, 2: 국물요리, 3: 밑반찬)
 
 * 모두 : `/foodtype`
 
+  <details>
+  <summary>API 반환 값 보기</summary>
+  <div markdown="1">
+  
   ```json
   [
     {
@@ -1260,9 +1278,16 @@
     }
   ]
   ```
+  
+  </div>
+  </details>
 
 * 개별 : `/foodtype/{foodtypeId}`
 
+  <details>
+  <summary>API 반환 값 보기</summary>
+  <div markdown="1">
+  
   ```json
   {
     "id": 1,
@@ -1426,11 +1451,18 @@
     ]
   }
   ```
+  
+  </div>
+  </details>
 
 #### 상세페이지
 
 * `/dish/{dishId}`
 
+  <details>
+  <summary>API 반환 값 보기</summary>
+  <div markdown="1">
+  
   ```json
   {
     "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
@@ -1474,3 +1506,6 @@
     ]
   }
   ```
+  
+  </div>
+  </details>
