@@ -5,6 +5,7 @@
 ## API
 
 - [API 문서](./API-Document)
+- [API 에러 문서](./API-Error-Response)
 
 ### Mock API
 
