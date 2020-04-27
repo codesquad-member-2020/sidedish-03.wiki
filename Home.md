@@ -31,3 +31,5 @@
 #### [데이터🧑‍💻](./Data)
 
 ### [DAO 인터페이스 메소드 시그니쳐 정의🛣](./코드-개요---함수-시그니처-정의)
+
+### OAuth 버튼 url 주소 : https://github.com/login/oauth/authorize\?client_id=bed01aae4e0ea3bebf24\&scope=user%20public_repo 
