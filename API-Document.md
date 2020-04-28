@@ -13,560 +13,650 @@
   <div markdown="1">
 
   ```json
-  [
-    {
-      "categoryId": 17010200,
-      "categoryName": "편리한반찬세트",
-      "items": [
-        {
-          "id": 3,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg",
-          "alt": "[소중한식사] 골뱅이무침 195g",
-          "title": "[소중한식사] 골뱅이무침 195g",
-          "description": "매콤새콤달콤, 반찬으로도 안주로도 좋은",
-          "normalPrice": "7,000",
-          "salePrice": "6,300",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 4,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
-          "alt": "[옹가솜씨] 꽁치간장조림 240g",
-          "title": "[옹가솜씨] 꽁치간장조림 240g",
-          "description": "생강 향이 산뜻한",
-          "normalPrice": "5,800",
-          "salePrice": "5,800",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 7,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg",
-          "alt": "[마샐미디쉬] 매콤마늘쫑 해산물볶음 180g",
-          "title": "[마샐미디쉬] 매콤마늘쫑 해산물볶음 180g",
-          "description": "탱글탱글한 새우와 오징어를 마늘쫑과 함께 매콤하게 볶아냈어요.",
-          "normalPrice": "6,900",
-          "salePrice": "6,210",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 8,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg",
-          "alt": "[빅마마의밥친구] 비빔오징어 150g",
-          "title": "[빅마마의밥친구] 비빔오징어 150g",
-          "description": "달콤한 신야초발효액이 포인트!",
-          "normalPrice": "5,000",
-          "salePrice": "5,000",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 17,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
-          "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
-          "title": "[마샐미디쉬] 유자소스 연근무침 250g",
-          "description": "향긋한 유자향과 아삭한 연근",
-          "normalPrice": "6,500",
-          "salePrice": "6,500",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            }
-          ]
-        },
-        {
-          "id": 18,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
-          "alt": "[동네부엌] 쇠고기야채장조림 200g",
-          "title": "[동네부엌] 쇠고기야채장조림 200g",
-          "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
-          "normalPrice": "7,400",
-          "salePrice": "7,400",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 19,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
-          "alt": "[소중한식사] 도라지초무침 150g",
-          "title": "[소중한식사] 도라지초무침 150g",
-          "description": "새콤달콤 입맛 돋우는",
-          "normalPrice": "4,000",
-          "salePrice": "4,000",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 20,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/422befe07f7e2860b9a83a8d7049ec2e.jpg",
-          "alt": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
-          "title": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
-          "description": "한국식 우엉조림과는 다른 진한 감칠맛",
-          "normalPrice": "3,300",
-          "salePrice": "3,300",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 21,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/d0b5d2be962947d9534e2140d1b34b2d.jpg",
-          "alt": "[빅마마의밥친구] 갈치포무침 150g",
-          "title": "[빅마마의밥친구] 갈치포무침 150g",
-          "description": "쉽게 접할수 없는 꼬순내가득 갈치포 무침",
-          "normalPrice": "7,000",
-          "salePrice": "7,000",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "categoryId": 17010330,
-      "categoryName": "간편한 덮밥요리",
-      "items": [
-        {
-          "id": 1,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
-          "alt": "[미노리키친] 규동 250g",
-          "title": "[미노리키친] 규동 250g",
-          "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
-          "normalPrice": "7,000",
-          "salePrice": "6,500",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            },
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "categoryId": 17011000,
-      "categoryName": "풍성한고기반찬",
-      "items": [
-        {
-          "id": 2,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
-          "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
-          "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
-          "description": "편식하는 아이도 좋아하는 건강한 연근조림",
-          "normalPrice": "5,500",
-          "salePrice": "5,500",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": []
-        },
-        {
-          "id": 18,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
-          "alt": "[동네부엌] 쇠고기야채장조림 200g",
-          "title": "[동네부엌] 쇠고기야채장조림 200g",
-          "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
-          "normalPrice": "7,400",
-          "salePrice": "7,400",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "categoryId": 17011200,
-      "categoryName": "할인특가세트상품",
-      "items": [
-        {
-          "id": 4,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
-          "alt": "[옹가솜씨] 꽁치간장조림 240g",
-          "title": "[옹가솜씨] 꽁치간장조림 240g",
-          "description": "생강 향이 산뜻한",
-          "normalPrice": "5,800",
-          "salePrice": "5,800",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 5,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
-          "alt": "[마더앤찬] 코다리구이 320g",
-          "title": "[마더앤찬] 코다리구이 320g",
-          "description": "큼지막하고 살집 많은 동태 한 마리로 만든 코다리구이입니다.",
-          "normalPrice": "7,500",
-          "salePrice": "6,750",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            }
-          ]
-        },
-        {
-          "id": 17,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
-          "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
-          "title": "[마샐미디쉬] 유자소스 연근무침 250g",
-          "description": "향긋한 유자향과 아삭한 연근",
-          "normalPrice": "6,500",
-          "salePrice": "6,500",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            }
-          ]
-        },
-        {
-          "id": 23,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/757878b14ee5a8d5af905c154fc38f01.jpg",
-          "alt": "[옹가솜씨] 달걀곤약조림 330g",
-          "title": "[옹가솜씨] 달걀곤약조림 330g",
-          "description": "칼로리 부담 쭉쭉 내린",
-          "normalPrice": "5,800",
-          "salePrice": "5,800",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 24,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/043cf496f07899e7515f761e29d1ffa9.jpg",
-          "alt": "[너의반찬] 미소된장 고추무침 200g",
-          "title": "[너의반찬] 미소된장 고추무침 200g",
-          "description": "고소한 양념 때문에 손이 자꾸 가요",
-          "normalPrice": "4,500",
-          "salePrice": "4,500",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "categoryId": 17011400,
-      "categoryName": "우리아이영양반찬",
-      "items": [
-        {
-          "id": 2,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
-          "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
-          "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
-          "description": "편식하는 아이도 좋아하는 건강한 연근조림",
-          "normalPrice": "5,500",
-          "salePrice": "5,500",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": []
-        },
-        {
-          "id": 4,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
-          "alt": "[옹가솜씨] 꽁치간장조림 240g",
-          "title": "[옹가솜씨] 꽁치간장조림 240g",
-          "description": "생강 향이 산뜻한",
-          "normalPrice": "5,800",
-          "salePrice": "5,800",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 5,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
-          "alt": "[마더앤찬] 코다리구이 320g",
-          "title": "[마더앤찬] 코다리구이 320g",
-          "description": "큼지막하고 살집 많은 동태 한 마리로 만든 코다리구이입니다.",
-          "normalPrice": "7,500",
-          "salePrice": "6,750",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            }
-          ]
-        },
-        {
-          "id": 10,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/c069bc32cb37727c59e1f0c2839311a0.jpg",
-          "alt": "[빅마마의밥친구] 된장찌개 900g",
-          "title": "[빅마마의밥친구] 된장찌개 900g",
-          "description": "항아리에서 숙성시킨 집된장으로만 맛을내 짜지 않은 된장찌개",
-          "normalPrice": "10,000",
-          "salePrice": "10,000",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": []
-        },
-        {
-          "id": 16,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
-          "alt": "[마더앤찬] 명란감자국  630ml",
-          "title": "[마더앤찬] 명란감자국 630ml",
-          "description": "간간한 저염명란과 고소한 감자가 조화로운 국이에요",
-          "normalPrice": "7,000",
-          "salePrice": "6,300",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            },
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 17,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
-          "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
-          "title": "[마샐미디쉬] 유자소스 연근무침 250g",
-          "description": "향긋한 유자향과 아삭한 연근",
-          "normalPrice": "6,500",
-          "salePrice": "6,500",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "백코특가",
-              "color": "#4590f4"
-            }
-          ]
-        },
-        {
-          "id": 18,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
-          "alt": "[동네부엌] 쇠고기야채장조림 200g",
-          "title": "[동네부엌] 쇠고기야채장조림 200g",
-          "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
-          "normalPrice": "7,400",
-          "salePrice": "7,400",
-          "deliveryTypes": [
-            "새벽배송"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 19,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
-          "alt": "[소중한식사] 도라지초무침 150g",
-          "title": "[소중한식사] 도라지초무침 150g",
-          "description": "새콤달콤 입맛 돋우는",
-          "normalPrice": "4,000",
-          "salePrice": "4,000",
-          "deliveryTypes": [
-            "새벽배송",
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        },
-        {
-          "id": 20,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/422befe07f7e2860b9a83a8d7049ec2e.jpg",
-          "alt": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
-          "title": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
-          "description": "한국식 우엉조림과는 다른 진한 감칠맛",
-          "normalPrice": "3,300",
-          "salePrice": "3,300",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "강운특가",
-              "color": "#000000"
-            }
-          ]
-        },
-        {
-          "id": 22,
-          "mainImage": "http://public.codesquad.kr/jk/storeapp/data/f6817349118d4c671da8dca9065649a9.jpg",
-          "alt": "[마더앤찬] 명란치즈계란말이 230g",
-          "title": "[마더앤찬] 명란치즈계란말이 230g",
-          "description": "아이반찬으로 최고 계란말이",
-          "normalPrice": "4,300",
-          "salePrice": "3,870",
-          "deliveryTypes": [
-            "전국택배"
-          ],
-          "badges": [
-            {
-              "name": "디온특가",
-              "color": "#d71555"
-            },
-            {
-              "name": "솔라특가",
-              "color": "#f56800"
-            }
-          ]
-        }
-      ]
-    }
-  ]
+  {
+    "name": "베스트셀러",
+    "description": "후기가 증명하는 베스트 반찬",
+    "bestDishes": [
+      {
+        "categoryId": 17010200,
+        "categoryName": "편리한반찬세트",
+        "items": [
+          {
+            "id": 3,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg",
+            "alt": "[소중한식사] 골뱅이무침 195g",
+            "title": "[소중한식사] 골뱅이무침 195g",
+            "description": "매콤새콤달콤, 반찬으로도 안주로도 좋은",
+            "normalPrice": "7,000",
+            "salePrice": "6,300",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
+            "alt": "[옹가솜씨] 꽁치간장조림 240g",
+            "title": "[옹가솜씨] 꽁치간장조림 240g",
+            "description": "생강 향이 산뜻한",
+            "normalPrice": "5,800",
+            "salePrice": "5,800",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg",
+            "alt": "[마샐미디쉬] 매콤마늘쫑 해산물볶음 180g",
+            "title": "[마샐미디쉬] 매콤마늘쫑 해산물볶음 180g",
+            "description": "탱글탱글한 새우와 오징어를 마늘쫑과 함께 매콤하게 볶아냈어요.",
+            "normalPrice": "6,900",
+            "salePrice": "6,210",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg",
+            "alt": "[빅마마의밥친구] 비빔오징어 150g",
+            "title": "[빅마마의밥친구] 비빔오징어 150g",
+            "description": "달콤한 신야초발효액이 포인트!",
+            "normalPrice": "5,000",
+            "salePrice": "5,000",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
+            "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "title": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "description": "향긋한 유자향과 아삭한 연근",
+            "normalPrice": "6,500",
+            "salePrice": "6,500",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              }
+            ]
+          },
+          {
+            "id": 18,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
+            "alt": "[동네부엌] 쇠고기야채장조림 200g",
+            "title": "[동네부엌] 쇠고기야채장조림 200g",
+            "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
+            "normalPrice": "7,400",
+            "salePrice": "7,400",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 19,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
+            "alt": "[소중한식사] 도라지초무침 150g",
+            "title": "[소중한식사] 도라지초무침 150g",
+            "description": "새콤달콤 입맛 돋우는",
+            "normalPrice": "4,000",
+            "salePrice": "4,000",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 20,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/422befe07f7e2860b9a83a8d7049ec2e.jpg",
+            "alt": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
+            "title": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
+            "description": "한국식 우엉조림과는 다른 진한 감칠맛",
+            "normalPrice": "3,300",
+            "salePrice": "3,300",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 21,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/d0b5d2be962947d9534e2140d1b34b2d.jpg",
+            "alt": "[빅마마의밥친구] 갈치포무침 150g",
+            "title": "[빅마마의밥친구] 갈치포무침 150g",
+            "description": "쉽게 접할수 없는 꼬순내가득 갈치포 무침",
+            "normalPrice": "7,000",
+            "salePrice": "7,000",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "categoryId": 17010330,
+        "categoryName": "간편한 덮밥요리",
+        "items": [
+          {
+            "id": 1,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
+            "alt": "[미노리키친] 규동 250g",
+            "title": "[미노리키친] 규동 250g",
+            "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
+            "normalPrice": "7,000",
+            "salePrice": "6,500",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              },
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
+            "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "description": "편식하는 아이도 좋아하는 건강한 연근조림",
+            "normalPrice": "5,500",
+            "salePrice": "5,500",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": []
+          },
+          {
+            "id": 3,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg",
+            "alt": "[소중한식사] 골뱅이무침 195g",
+            "title": "[소중한식사] 골뱅이무침 195g",
+            "description": "매콤새콤달콤, 반찬으로도 안주로도 좋은",
+            "normalPrice": "7,000",
+            "salePrice": "6,300",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 23,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/757878b14ee5a8d5af905c154fc38f01.jpg",
+            "alt": "[옹가솜씨] 달걀곤약조림 330g",
+            "title": "[옹가솜씨] 달걀곤약조림 330g",
+            "description": "칼로리 부담 쭉쭉 내린",
+            "normalPrice": "5,800",
+            "salePrice": "5,800",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "categoryId": 17011000,
+        "categoryName": "풍성한고기반찬",
+        "items": [
+          {
+            "id": 2,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
+            "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "description": "편식하는 아이도 좋아하는 건강한 연근조림",
+            "normalPrice": "5,500",
+            "salePrice": "5,500",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": []
+          },
+          {
+            "id": 18,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
+            "alt": "[동네부엌] 쇠고기야채장조림 200g",
+            "title": "[동네부엌] 쇠고기야채장조림 200g",
+            "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
+            "normalPrice": "7,400",
+            "salePrice": "7,400",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
+            "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "description": "편식하는 아이도 좋아하는 건강한 연근조림",
+            "normalPrice": "5,500",
+            "salePrice": "5,500",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": []
+          },
+          {
+            "id": 8,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg",
+            "alt": "[빅마마의밥친구] 비빔오징어 150g",
+            "title": "[빅마마의밥친구] 비빔오징어 150g",
+            "description": "달콤한 신야초발효액이 포인트!",
+            "normalPrice": "5,000",
+            "salePrice": "5,000",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "categoryId": 17011200,
+        "categoryName": "할인특가세트상품",
+        "items": [
+          {
+            "id": 4,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
+            "alt": "[옹가솜씨] 꽁치간장조림 240g",
+            "title": "[옹가솜씨] 꽁치간장조림 240g",
+            "description": "생강 향이 산뜻한",
+            "normalPrice": "5,800",
+            "salePrice": "5,800",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
+            "alt": "[마더앤찬] 코다리구이 320g",
+            "title": "[마더앤찬] 코다리구이 320g",
+            "description": "큼지막하고 살집 많은 동태 한 마리로 만든 코다리구이입니다.",
+            "normalPrice": "7,500",
+            "salePrice": "6,750",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
+            "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "title": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "description": "향긋한 유자향과 아삭한 연근",
+            "normalPrice": "6,500",
+            "salePrice": "6,500",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              }
+            ]
+          },
+          {
+            "id": 23,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/757878b14ee5a8d5af905c154fc38f01.jpg",
+            "alt": "[옹가솜씨] 달걀곤약조림 330g",
+            "title": "[옹가솜씨] 달걀곤약조림 330g",
+            "description": "칼로리 부담 쭉쭉 내린",
+            "normalPrice": "5,800",
+            "salePrice": "5,800",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 24,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/043cf496f07899e7515f761e29d1ffa9.jpg",
+            "alt": "[너의반찬] 미소된장 고추무침 200g",
+            "title": "[너의반찬] 미소된장 고추무침 200g",
+            "description": "고소한 양념 때문에 손이 자꾸 가요",
+            "normalPrice": "4,500",
+            "salePrice": "4,500",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "categoryId": 17011400,
+        "categoryName": "우리아이영양반찬",
+        "items": [
+          {
+            "id": 2,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
+            "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+            "description": "편식하는 아이도 좋아하는 건강한 연근조림",
+            "normalPrice": "5,500",
+            "salePrice": "5,500",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": []
+          },
+          {
+            "id": 4,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
+            "alt": "[옹가솜씨] 꽁치간장조림 240g",
+            "title": "[옹가솜씨] 꽁치간장조림 240g",
+            "description": "생강 향이 산뜻한",
+            "normalPrice": "5,800",
+            "salePrice": "5,800",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
+            "alt": "[마더앤찬] 코다리구이 320g",
+            "title": "[마더앤찬] 코다리구이 320g",
+            "description": "큼지막하고 살집 많은 동태 한 마리로 만든 코다리구이입니다.",
+            "normalPrice": "7,500",
+            "salePrice": "6,750",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/c069bc32cb37727c59e1f0c2839311a0.jpg",
+            "alt": "[빅마마의밥친구] 된장찌개 900g",
+            "title": "[빅마마의밥친구] 된장찌개 900g",
+            "description": "항아리에서 숙성시킨 집된장으로만 맛을내 짜지 않은 된장찌개",
+            "normalPrice": "10,000",
+            "salePrice": "10,000",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": []
+          },
+          {
+            "id": 16,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
+            "alt": "[마더앤찬] 명란감자국  630ml",
+            "title": "[마더앤찬] 명란감자국 630ml",
+            "description": "간간한 저염명란과 고소한 감자가 조화로운 국이에요",
+            "normalPrice": "7,000",
+            "salePrice": "6,300",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              },
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
+            "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "title": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "description": "향긋한 유자향과 아삭한 연근",
+            "normalPrice": "6,500",
+            "salePrice": "6,500",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "백코특가",
+                "color": "#4590f4"
+              }
+            ]
+          },
+          {
+            "id": 18,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
+            "alt": "[동네부엌] 쇠고기야채장조림 200g",
+            "title": "[동네부엌] 쇠고기야채장조림 200g",
+            "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
+            "normalPrice": "7,400",
+            "salePrice": "7,400",
+            "deliveryTypes": [
+              "새벽배송"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 19,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
+            "alt": "[소중한식사] 도라지초무침 150g",
+            "title": "[소중한식사] 도라지초무침 150g",
+            "description": "새콤달콤 입맛 돋우는",
+            "normalPrice": "4,000",
+            "salePrice": "4,000",
+            "deliveryTypes": [
+              "새벽배송",
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          },
+          {
+            "id": 20,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/422befe07f7e2860b9a83a8d7049ec2e.jpg",
+            "alt": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
+            "title": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
+            "description": "한국식 우엉조림과는 다른 진한 감칠맛",
+            "normalPrice": "3,300",
+            "salePrice": "3,300",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "강운특가",
+                "color": "#000000"
+              }
+            ]
+          },
+          {
+            "id": 22,
+            "mainImage": "http://public.codesquad.kr/jk/storeapp/data/f6817349118d4c671da8dca9065649a9.jpg",
+            "alt": "[마더앤찬] 명란치즈계란말이 230g",
+            "title": "[마더앤찬] 명란치즈계란말이 230g",
+            "description": "아이반찬으로 최고 계란말이",
+            "normalPrice": "4,300",
+            "salePrice": "3,870",
+            "deliveryTypes": [
+              "전국택배"
+            ],
+            "badges": [
+              {
+                "name": "디온특가",
+                "color": "#d71555"
+              },
+              {
+                "name": "솔라특가",
+                "color": "#f56800"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
   ```
-  
+
   </div>
   </details>
 
